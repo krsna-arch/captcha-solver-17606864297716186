@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Captcha Solver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Captcha Solver</h1>
+    <p>Enter the URL of an image containing a captcha to solve it.</p>
+    <form id="captcha-form">
+      <label for="captcha-url">Captcha Image URL:</label>
+      <input type="url" id="captcha-url" name="captcha-url" placeholder="https://example.com/captcha.png" required />
+      <button type="submit">Load Captcha</button>
+    </form>
+
+    <section id="captcha-section" class="hidden">
+      <h2>Captcha Image</h2>
+      <img id="captcha-image" alt="Captcha" />
+      <div id="result">
+        <h3>Detected Text:</h3>
+        <p id="detected-text">-</p>
+      </div>
+      <button id="solve-btn">Solve Captcha</button>
+      <div id="error-message" role="alert"></div>
+    </section>
+
+    <footer>
+      <p>Captcha Solver &copy; 2024 &mdash; Licensed under MIT</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
